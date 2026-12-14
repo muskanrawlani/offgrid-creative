@@ -24,7 +24,7 @@ A single-page landing page designed with a minimal aesthetic, strong typography,
 
 ## ✦ Live Demo
 
-[View OFFGRID Live](https://muskanrawlani.github.io/offgrid-creative/)
+https://muskanrawlani.github.io/offgrid-creative/
 
 ## ✦ Project Structure
 
