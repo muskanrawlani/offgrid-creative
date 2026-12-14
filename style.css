@@ -1,0 +1,318 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f3f0e9;
+    color: #191916;
+    font-family: "DM Sans", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #dedbd3;
+}
+
+.brand {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.brand span {
+    font-size: 11px;
+    vertical-align: top;
+}
+
+.nav-links {
+    display: flex;
+    gap: 38px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.5;
+}
+
+.nav-button {
+    padding: 12px 21px;
+    border: 1px solid #191916;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: #191916;
+    color: white;
+}
+
+
+/* HERO */
+
+.hero {
+    padding: 75px 10% 20px;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.dot {
+    height: 9px;
+    width: 9px;
+    border-radius: 50%;
+    background: #bd5936;
+}
+
+.hero h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(65px, 9.5vw, 135px);
+    line-height: 0.86;
+    letter-spacing: -8px;
+    font-weight: 700;
+}
+
+.outline {
+    display: block;
+    color: transparent;
+    -webkit-text-stroke: 1.5px #191916;
+}
+
+.hero-bottom {
+    margin-top: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-bottom p {
+    max-width: 370px;
+    color: #77736c;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+}
+
+.primary,
+.secondary {
+    padding: 15px 22px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #191916;
+    color: white;
+}
+
+.primary:hover {
+    background: #bd5936;
+}
+
+.secondary {
+    border: 1px solid #191916;
+}
+
+.secondary:hover {
+    background: #191916;
+    color: white;
+}
+
+
+/* IMAGE GALLERY */
+
+.gallery {
+    width: 100%;
+    height: 310px;
+    padding: 20px 15% 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-card {
+    width: 29%;
+    height: 245px;
+    position: relative;
+    overflow: hidden;
+    border: 6px solid #f3f0e9;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-card span {
+    position: absolute;
+    bottom: 12px;
+    left: 10px;
+    padding: 7px 10px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.55);
+    color: white;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.card-one {
+    transform: rotate(-7deg) translateY(12px);
+    z-index: 1;
+}
+
+.card-two {
+    transform: rotate(0deg) translateY(-12px);
+    z-index: 2;
+}
+
+.card-three {
+    transform: rotate(7deg) translateY(12px);
+    z-index: 1;
+}
+
+.image-card:hover {
+    transform: rotate(0deg) translateY(-18px);
+    z-index: 5;
+}
+
+
+/* BOTTOM NOTE */
+
+.bottom-note {
+    padding: 12px 10%;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #dedbd3;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #77736c;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    .brand {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 75px 6% 25px;
+    }
+
+    .hero h1 {
+        font-size: clamp(55px, 12vw, 90px);
+        letter-spacing: -4px;
+    }
+
+    .hero-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .gallery {
+        height: 270px;
+        padding: 20px 5%;
+    }
+
+    .image-card {
+        width: 34%;
+        height: 190px;
+        border-width: 4px;
+    }
+
+    .image-card span {
+        font-size: 6px;
+        left: 4px;
+        bottom: 7px;
+    }
+
+    .bottom-note {
+        padding: 15px 5%;
+        font-size: 7px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .hero h1 {
+        font-size: 53px;
+    }
+
+    .availability {
+        font-size: 8px;
+    }
+
+    .actions {
+        flex-wrap: wrap;
+    }
+
+    .gallery {
+        height: 230px;
+        padding: 15px 3%;
+    }
+
+    .image-card {
+        height: 160px;
+    }
+}
